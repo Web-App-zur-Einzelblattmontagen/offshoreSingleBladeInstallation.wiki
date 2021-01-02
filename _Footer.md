@@ -1,1 +1,1 @@
-This is a scientific documentation for this <p> <a href="http://example.com">Web App</a>.</p>
+This is a scientific documentation.
