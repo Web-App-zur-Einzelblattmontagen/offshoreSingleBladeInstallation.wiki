@@ -6,7 +6,7 @@
 
 [Home](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki)
 
-[Quick Walkthrough](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Quick-Walkthrough)
+[Web Application Walkthrough](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Quick-Walkthrough)
 
 
 ## **Development**
