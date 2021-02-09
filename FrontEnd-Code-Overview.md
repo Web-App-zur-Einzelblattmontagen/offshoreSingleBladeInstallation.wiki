@@ -1,0 +1,1 @@
+Hier soll der react code und die verzeichnisstruktur erläutert werden
