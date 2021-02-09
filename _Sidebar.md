@@ -25,3 +25,5 @@
 ## Help
 
 [FAQ](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/FAQ)
+
+[Contact](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Contact)
