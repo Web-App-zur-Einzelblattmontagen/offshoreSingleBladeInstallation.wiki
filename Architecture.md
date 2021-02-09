@@ -1,0 +1,1 @@
+Hier soll die Architektur der Homepage erläutert werden
