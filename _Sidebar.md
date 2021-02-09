@@ -1,0 +1,1 @@
+![BIK-Logo](https://www.bik.uni-bremen.de/Dateien/bik-logo_2013_ohne_text.svg)
