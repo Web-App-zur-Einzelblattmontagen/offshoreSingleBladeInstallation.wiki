@@ -10,7 +10,6 @@
 
 [Quick Walkthrough](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Quick-Walkthrough)
 
-***
 
 ## Development
 
@@ -22,6 +21,7 @@
 
 [API Code Overview](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/API-Code-Overview)
 
-***
+
+## Help
 
 [FAQ](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/FAQ)
