@@ -1,0 +1,1 @@
+An intuitive and helpful tool for statistical analysis of measurement data, in the context of single blade installation.
