@@ -1,1 +1,1 @@
-© BIK Institut für integrierte Produktentwicklung - Badgasteinerstr. 1 - D-28359 Bremen
+© BIK Institute for Integrated Product Development - Badgasteinerstr. 1 - D-28359 Bremen
