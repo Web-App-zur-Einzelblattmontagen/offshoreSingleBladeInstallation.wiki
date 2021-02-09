@@ -10,6 +10,8 @@
 
 [Setup for Local Development](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Setup-for-Local-Development)
 
+[Architecture](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Architecture)
+
 [FrontEnd Code Overview](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/FrontEnd-Code-Overview)
 
 [FAQ](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/FAQ)
