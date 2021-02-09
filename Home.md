@@ -1,4 +1,4 @@
-The **Institute for Integrated Product Development (BIK)** is an institute of the University of Bremen and belongs to the Department of Production Engineering. The Head of the institute is Prof. Dr.-Ing. Klaus-Dieter Thoben.
+The [Institute for Integrated Product Development (BIK)](https://www.bik.uni-bremen.de/index.php) is an institute of the University of Bremen and belongs to the Department of Production Engineering. The Head of the institute is Prof. Dr.-Ing. Klaus-Dieter Thoben.
 Besides teaching the institute is highly involved in application orientated research. We offer lectures in "Engineering Drawing, Machine Elements, Design Engineering and Computer Aided Modelling" for students of the degree programmes "System Engineering, Production Engineering and Industrial Engineering". Our research expertise is concentrated on the development of product constructed by renewable resources, glass fibre or carbon fibre materials. The main focus lies on the automatically positioning, draping and cutting of the textile fibres. Adjustment and cutting of the fibres is performed by the support of robots programmed with a predefined cutting and positioning plan.
 
 
