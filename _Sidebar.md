@@ -1,1 +1,1 @@
-![BIK-Logo](https://www.bik.uni-bremen.de/Dateien/bik-logo_2013_ohne_text.svg)
+![BIK-Logo](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/blob/main/src/assets/images/bikLogo.svg)
