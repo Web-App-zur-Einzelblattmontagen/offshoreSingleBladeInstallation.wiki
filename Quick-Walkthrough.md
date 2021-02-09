@@ -1,0 +1,1 @@
+Hier sollen die einzelnen Seiten und die grundlegenden funktionen der web app gezeigt werden.
