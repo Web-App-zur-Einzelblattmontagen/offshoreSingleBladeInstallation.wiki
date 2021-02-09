@@ -1,1 +1,2 @@
 ![BIK-Logo](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/blob/main/src/assets/images/bikLogo.svg)
+[Home](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki)
