@@ -2,8 +2,6 @@
 
 <br/>
 
-# Offshore Single Blade Installation
-
 ## **Basics**
 
 [Home](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki)
