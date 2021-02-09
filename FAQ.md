@@ -1,1 +1,1 @@
-einige gute fragen und antworten dazu
+einige gute fragen und antworten dazu. Diese natürlich mit dem FAQ Bereich auf der Homepage abgleichen
