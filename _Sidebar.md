@@ -7,3 +7,7 @@
 <br/>
 
 [Home](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki)
+
+<br/>
+
+[Setup for Local-Development](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Setup-for-Local-Development)
