@@ -1,0 +1,1 @@
+Hier soll auf die firbase angebote eingegangen werden und wie dieses integriert wurde
