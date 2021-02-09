@@ -4,14 +4,14 @@
 
 # Offshore Single Blade Installation
 
-**## Basics**
+## **Basics**
 
 [Home](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki)
 
 [Quick Walkthrough](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Quick-Walkthrough)
 
 
-**## Development**
+## **Development**
 
 [Setup for Local Development](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Setup-for-Local-Development)
 
@@ -24,7 +24,7 @@
 [CI and CD Overview](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/CI--and-CD-Overview)
 
 
-**## Help**
+## **Help**
 
 [FAQ](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/FAQ)
 
