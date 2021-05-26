@@ -27,10 +27,13 @@ https://nodejs.org/en/download/
 ### Browser
 Google Chrome is a fast and free web browser.
 #### Install Chrome on Windows
-Download the installation file.
-If prompted, click Run or Save.
-If you chose Save, double-click the download to start installing.
-Start Chrome:
+1. Download the installation file https://www.google.com/chrome/
+
+2 If prompted, click Run or Save.
+
+3. If you chose Save, double-click the download to start installing.
+
+4. Start Chrome:
 <ul>
 <li>Windows 7: A Chrome window opens once everything is done.</li>
 <li>Windows 8 & 8.1: A welcome dialog appears. Click Next to select your default browser.</li>
