@@ -23,9 +23,23 @@ To get an automated installation you can use the Git Chocolatey package. Note th
 ### Node
 The easiest and operating system-independent way is to download Node.js from the following link.
 https://nodejs.org/en/download/
+
 ### Browser
-### usw.
+Google Chrome is a fast and free web browser.
+#### Install Chrome on Windows
+Download the installation file.
+If prompted, click Run or Save.
+If you chose Save, double-click the download to start installing.
+Start Chrome:
+<ul>
+<li>Windows 7: A Chrome window opens once everything is done.</li>
+<li>Windows 8 & 8.1: A welcome dialog appears. Click Next to select your default browser.</li>
+<li>Windows 10: A Chrome window opens after everything is done. You can make Chrome your default browser.</li>
+</ul>
+
+If you've used a different browser, like Internet Explorer or Safari, you can import your settings into Chrome.
+
 
 # Installation
-### siehe bitte readme anleitung und ergänze diese durch weitere Beschreibungen
+
 
