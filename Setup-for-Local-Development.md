@@ -1,6 +1,6 @@
-# Requirements
-## Git
-### Installing on Linux
+#Requirements
+###**Git**
+Installing on Linux
 
 ### Node
 ### Browser
