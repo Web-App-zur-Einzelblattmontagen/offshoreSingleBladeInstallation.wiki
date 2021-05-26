@@ -28,20 +28,28 @@ https://nodejs.org/en/download/
 Google Chrome is a fast and free web browser.
 #### Install Chrome on Windows
 1. Download the installation file https://www.google.com/chrome/
-
-2 If prompted, click Run or Save.
-
+2. If prompted, click Run or Save.
 3. If you chose Save, double-click the download to start installing.
-
 4. Start Chrome:
 <ul>
 <li>Windows 7: A Chrome window opens once everything is done.</li>
 <li>Windows 8 & 8.1: A welcome dialog appears. Click Next to select your default browser.</li>
 <li>Windows 10: A Chrome window opens after everything is done. You can make Chrome your default browser.</li>
 </ul>
-
 If you've used a different browser, like Internet Explorer or Safari, you can import your settings into Chrome.
 
+#### Install Chrome on Mac
+1. Download the installation file https://www.google.com/chrome/
+2. Open the file called "googlechrome.dmg."
+3. In the window that opens, find Chrome Chrome.
+4. Drag Chrome to the Applications folder.
+<ul>
+<li>You might be asked to enter the admin password.</li>
+<li>If you don't know the admin password, drag Chrome to a place on your computer where you can make edits, like your desktop.</li>
+</ul>
+5. Open Chrome.
+6. Open Finder.
+7. In the sidebar, to the right of Google Chrome, click Eject Eject.
 
 # Installation
 
