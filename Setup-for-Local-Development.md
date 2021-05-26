@@ -51,6 +51,16 @@ If you've used a different browser, like Internet Explorer or Safari, you can im
 6. Open Finder.
 7. In the sidebar, to the right of Google Chrome, click Eject Eject.
 
-# Installation
+#### Install Chrome on Linux
+
+Use the same software that installs programs on your computer to install Chrome. You'll be asked to enter the administrator account password.
+
+1. Download the installation file https://www.google.com/chrome/
+2. To open the package, click OK.
+3. Click Install Package.
+
+Google Chrome will be added to your software manager so it stays up-to-date.
+
+# Installation of the project
 
 
