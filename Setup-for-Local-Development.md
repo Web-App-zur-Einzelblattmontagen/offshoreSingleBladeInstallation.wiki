@@ -20,9 +20,14 @@ If you want a more up to date version, you can also install it via a binary inst
 #### Installing on Windows
 There are also a few ways to install Git on Windows. The most official build is available for download on the Git website. Just go to https://git-scm.com/download/win and the download will start automatically. Note that this is a project called Git for Windows, which is separate from Git itself; for more information on it, go to https://gitforwindows.org.
 To get an automated installation you can use the Git Chocolatey package. Note that the Chocolatey package is community maintained.
+
+<hr/>
+
 ### Node
 The easiest and operating system-independent way is to download Node.js from the following link.
 https://nodejs.org/en/download/
+
+<hr/>
 
 ### Browser
 Google Chrome is a fast and free web browser.
@@ -60,6 +65,8 @@ Use the same software that installs programs on your computer to install Chrome.
 3. Click Install Package.
 
 Google Chrome will be added to your software manager so it stays up-to-date.
+
+<hr/>
 
 # Installation of the project
 
