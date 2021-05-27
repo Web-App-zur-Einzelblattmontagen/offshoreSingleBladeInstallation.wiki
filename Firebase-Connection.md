@@ -1,2 +1,3 @@
 Firebase Hosting is a fully-managed hosting service for static and dynamic content as well as microservices. The service is backed by SSD storage and a global CDN (content delivery network). Zero-configuration SSL is built into Firebase Hosting, so content is always delivered securely.
+
 We used GitHub Actions to automate the deployment process for our Firebase app. With Github Actions we can build, test and deploy our code to Firebase Hosting completely automatically just by pushing to the main brach in our Github repository. GitHub Actions makes it easy to automate all of the software workflows.
