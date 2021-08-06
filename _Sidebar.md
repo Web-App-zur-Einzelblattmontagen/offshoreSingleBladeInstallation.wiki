@@ -15,8 +15,6 @@
 
 [Architecture](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Architecture)
 
-[Database Design](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Database-Design)
-
 [Firebase Connection](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Firebase-Connection)
 
 [CI and CD Overview](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/CI--and-CD-Overview)
