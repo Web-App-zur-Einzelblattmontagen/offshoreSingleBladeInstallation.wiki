@@ -1,1 +1,0 @@
-Hier soll beschrieben werden, welches Format die hochzuladenden Daten haben sollen.
