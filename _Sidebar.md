@@ -6,8 +6,6 @@
 
 [Home](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki)
 
-[Web Application Walkthrough](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Web-Application-Walkthrough)
-
 [Plotting Function | SampleData](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Plotting-Function-%7C-Sample-Data)
 ## **Development**
 
