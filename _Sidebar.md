@@ -6,7 +6,7 @@
 
 [Home](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki)
 
-[Data format](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Data format)
+[Data format](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Data-format)
 ## **Development**
 
 [Setup for Local Development](https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation/wiki/Setup-for-Local-Development)
