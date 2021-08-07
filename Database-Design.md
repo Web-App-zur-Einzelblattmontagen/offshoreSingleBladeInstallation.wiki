@@ -1,1 +1,0 @@
-Hier auf die verschiedenen datenbanken, ihre ansteuerung durch frontend und api sowie das interne design eingehen
