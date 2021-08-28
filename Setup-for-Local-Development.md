@@ -69,5 +69,24 @@ Google Chrome will be added to your software manager so it stays up-to-date.
 <hr/>
 
 # Installation of the project
+Execute the following commands in a shell to start the web app frontend on your local development environment.
 
+```
+$ git clone https://github.com/Web-App-zur-Einzelblattmontagen/offshoreSingleBladeInstallation.git
+$ cd offshoreSingleBladeInstallation
+$ npm install
+$ npm build
+$ npm run start
+
+open http://localhost:3000/ 
+```
+
+Execute the following commands in a second shell to start the web app backend on your local development environment.
+ 
+```
+$ cd offshoreSingleBladeInstallation/backend
+$ python __init__.py
+```
+
+ Open the file offshoreSingleBladeInstallation/src/components/sections/Charts.js and change the link in line 24 to "http://localhost:5000"
 
