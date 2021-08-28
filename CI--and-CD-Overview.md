@@ -1,1 +1,0 @@
-Hier auf die github actions skripte eingehen und auch auf die firebase deployment prozesse
